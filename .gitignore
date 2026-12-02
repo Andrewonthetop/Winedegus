@@ -1,0 +1,11 @@
+# copie complete de l'ancien projet (70 Mo)
+MUSEE_DU_VIN_projet.zip
+# sauvegardes locales
+sauvegarde_olivier/
+sauvegarde_voix_olivier/
+# Python / Blender
+__pycache__/
+*.pyc
+*.blend1
+# reglages locaux de Claude Code
+.claude/

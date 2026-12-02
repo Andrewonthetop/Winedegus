@@ -1,0 +1,146 @@
+{
+ "narration_1": {
+  "qui": "narrateur",
+  "texte": "Bienvenue au Musée du Vin. Trois salles voûtées et douze grands vins vous attendent."
+ },
+ "narration_2": {
+  "qui": "narrateur",
+  "texte": "Première salle : les grands vins de Bordeaux. Pauillac, Margaux, Saint-Émilion… et l'or liquide de Sauternes."
+ },
+ "narration_3": {
+  "qui": "narrateur",
+  "texte": "Voici les crayères de la Champagne, de l'Alsace et de la Loire : des bulles fines et des blancs ciselés."
+ },
+ "narration_4": {
+  "qui": "narrateur",
+  "texte": "La Bourgogne, le Rhône et la Provence : pinot noir, grenache… et un rosé de Méditerranée."
+ },
+ "narration_5": {
+  "qui": "narrateur",
+  "texte": "Et à la fin de la visite, la boutique vous attend pour emporter vos bouteilles préférées."
+ },
+ "narration_6": {
+  "qui": "narrateur",
+  "texte": "Votre visite commence ici. Olivier, notre sommelier, sera ravi de vous guider."
+ },
+ "olivier_bonjour": {
+  "qui": "olivier",
+  "texte": "Bonjour, et bienvenue ! Quel vin souhaitez-vous découvrir ? Je vous y emmène."
+ },
+ "olivier_suivez": {
+  "qui": "olivier",
+  "texte": "Excellent choix ! Suivez-moi."
+ },
+ "olivier_parici": {
+  "qui": "olivier",
+  "texte": "Par ici, je vous attends !"
+ },
+ "olivier_chemin": {
+  "qui": "olivier",
+  "texte": "Je ne trouve pas le chemin… suivez le plan du hall !"
+ },
+ "olivier_jarrive": {
+  "qui": "olivier",
+  "texte": "J'arrive !"
+ },
+ "olivier_mevoila": {
+  "qui": "olivier",
+  "texte": "Me voilà ! Que puis-je faire pour vous ?"
+ },
+ "olivier_aurevoir": {
+  "qui": "olivier",
+  "texte": "Je reste à votre disposition, n'hésitez pas à m'appeler."
+ },
+ "olivier_boutique": {
+  "qui": "olivier",
+  "texte": "Voici notre boutique ! Approchez-vous du comptoir, Camille va s'occuper de vous."
+ },
+ "olivier_accueil": {
+  "qui": "olivier",
+  "texte": "Nous voici à l'accueil."
+ },
+ "olivier_ivre": {
+  "qui": "olivier",
+  "texte": "Oh là là… Doucement sur la dégustation, mon ami !"
+ },
+ "vin_collines": {
+  "qui": "olivier",
+  "texte": "Voici le Château des Collines, un Pauillac 2018. Cassis, cèdre et vanille : à vous !"
+ },
+ "vin_belair": {
+  "qui": "olivier",
+  "texte": "Voici le Château Belair-Lagune, un Margaux 2015. Tout en finesse, avec des notes de violette."
+ },
+ "vin_moulins": {
+  "qui": "olivier",
+  "texte": "Voici le Clos des Trois Moulins, un Saint-Émilion Grand Cru 2016, gourmand et velouté."
+ },
+ "vin_brume": {
+  "qui": "olivier",
+  "texte": "Voici le Château La Brume Dorée, un Sauternes 2017. Abricot, miel… un vrai délice."
+ },
+ "vin_varenne": {
+  "qui": "olivier",
+  "texte": "Voici le Domaine Varenne-Morel, un Gevrey-Chambertin 2019, tout en griotte et en dentelle."
+ },
+ "vin_perrieres": {
+  "qui": "olivier",
+  "texte": "Voici le Domaine des Perrières, un Meursault 2020 : beurre frais et noisette grillée."
+ },
+ "vin_garrigue": {
+  "qui": "olivier",
+  "texte": "Voici le Mas de la Garrigue, un Châteauneuf-du-Pape 2019, puissant et épicé."
+ },
+ "vin_lucie": {
+  "qui": "olivier",
+  "texte": "Voici la Bastide Sainte-Lucie, un rosé de Provence 2023, frais comme un matin d'été."
+ },
+ "vin_delorme": {
+  "qui": "olivier",
+  "texte": "Voici le champagne Delorme-Vallet, un Grand Cru tout en bulles fines. Santé !"
+ },
+ "vin_delorme_rose": {
+  "qui": "olivier",
+  "texte": "Voici le Delorme-Vallet Rosé : fraise des bois et pain grillé. Parfait pour trinquer !"
+ },
+ "vin_kessler": {
+  "qui": "olivier",
+  "texte": "Voici le Domaine Kessler-Hauth, un riesling d'Alsace Grand Cru 2021, sec et ciselé."
+ },
+ "vin_loups": {
+  "qui": "olivier",
+  "texte": "Voici le Domaine de la Grange aux Loups, un Sancerre 2022, vif et minéral."
+ },
+ "camille_bienvenue": {
+  "qui": "camille",
+  "texte": "Bienvenue à la boutique ! Que puis-je vous proposer ?"
+ },
+ "camille_merci": {
+  "qui": "camille",
+  "texte": "Merci beaucoup ! Vos bouteilles vous attendent dans la caisse, sur le comptoir."
+ },
+ "accueil_bienvenue": {
+  "qui": "accueil",
+  "texte": "Bonjour et bienvenue au Musée du Vin ! La visite commence juste devant vous, par la salle des Bordeaux."
+ },
+ "accueil_visite": {
+  "qui": "accueil",
+  "texte": "Approchez-vous d'une vitrine et appuyez sur E : vous pourrez ouvrir la bouteille, servir, sentir et goûter le vin."
+ },
+ "accueil_olivier": {
+  "qui": "accueil",
+  "texte": "Olivier, notre sommelier, peut vous accompagner jusqu'au vin de votre choix. Appelez-le avec la touche T."
+ },
+ "accueil_boutique": {
+  "qui": "accueil",
+  "texte": "La boutique se trouve tout au bout du musée, après la salle de Bourgogne."
+ },
+ "accueil_moderation": {
+  "qui": "accueil",
+  "texte": "Et attention : trois verres en moins d'une minute, et la tête commence à tourner ! À consommer avec modération."
+ },
+ "accueil_aurevoir": {
+  "qui": "accueil",
+  "texte": "Très bonne visite !"
+ }
+}

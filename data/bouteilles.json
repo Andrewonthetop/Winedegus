@@ -1,0 +1,1254 @@
+{
+ "salles": [
+  {
+   "id": "hall",
+   "type": "accueil",
+   "cx": 0,
+   "cz": 15,
+   "w": 16,
+   "d": 14,
+   "titre": "ACCUEIL",
+   "nom": "Musée du Vin",
+   "sous": "Bienvenue",
+   "mosaique": [
+    "#a8742c",
+    "#c08a38",
+    "#8a5a22",
+    "#d8a850",
+    "#6e4418"
+   ],
+   "sol": "bois",
+   "voute": "#efe4d2",
+   "mur": "#d9c7a8",
+   "lumiere": "#ffc88a"
+  },
+  {
+   "id": "bordeaux",
+   "type": "degustation",
+   "cx": 0,
+   "cz": 0,
+   "w": 24,
+   "d": 16,
+   "titre": "SALLE I",
+   "nom": "Les Grands Vins de Bordeaux",
+   "sous": "Médoc · Saint-Émilion · Sauternes",
+   "mosaique": [
+    "#9a6420",
+    "#b87a2a",
+    "#7a4a18",
+    "#d09a48",
+    "#5e3812",
+    "#c8a060"
+   ],
+   "sol": "bois",
+   "voute": "#efe4d2",
+   "mur": "#d6c3a2",
+   "lumiere": "#ffc58a"
+  },
+  {
+   "id": "bourgogne",
+   "type": "degustation",
+   "cx": 24,
+   "cz": 0,
+   "w": 24,
+   "d": 16,
+   "titre": "SALLE II",
+   "nom": "Bourgogne, Rhône & Provence",
+   "sous": "Côte de Nuits · Côte de Beaune · Vallée du Rhône · Méditerranée",
+   "mosaique": [
+    "#9a3a22",
+    "#b8562e",
+    "#7a2a18",
+    "#c8783a",
+    "#5e2012",
+    "#d0a060"
+   ],
+   "sol": "bois_fonce",
+   "voute": "#eedfcc",
+   "mur": "#d8bfa0",
+   "lumiere": "#ffc080"
+  },
+  {
+   "id": "champagne",
+   "type": "degustation",
+   "cx": -24,
+   "cz": 0,
+   "w": 24,
+   "d": 16,
+   "titre": "SALLE III",
+   "nom": "Champagne, Alsace & Loire",
+   "sous": "Les crayères · Les vins du Nord-Est et du Val de Loire",
+   "mosaique": [
+    "#c8b080",
+    "#e0cc98",
+    "#a89060",
+    "#f0e0b8",
+    "#8a7448",
+    "#d8c090"
+   ],
+   "sol": "pierre",
+   "voute": "#f2ece0",
+   "mur": "#e4dccb",
+   "lumiere": "#ffe2bc"
+  },
+  {
+   "id": "boutique",
+   "type": "boutique",
+   "cx": 46,
+   "cz": 0,
+   "w": 20,
+   "d": 16,
+   "titre": "BOUTIQUE",
+   "nom": "La Boutique du Musée",
+   "sous": "Emportez vos vins préférés",
+   "mosaique": [
+    "#2e4a32",
+    "#3e6040",
+    "#1e3422",
+    "#b89a50",
+    "#5a7a4a",
+    "#d8b860"
+   ],
+   "sol": "bois",
+   "voute": "#efe6d6",
+   "mur": "#d8c8aa",
+   "lumiere": "#ffd09a"
+  }
+ ],
+ "portes": [
+  {
+   "a": "hall",
+   "b": "bordeaux",
+   "axe": "z",
+   "x": 0,
+   "z": 8
+  },
+  {
+   "a": "bordeaux",
+   "b": "bourgogne",
+   "axe": "x",
+   "x": 12,
+   "z": 4.5
+  },
+  {
+   "a": "champagne",
+   "b": "bordeaux",
+   "axe": "x",
+   "x": -12,
+   "z": 4.5
+  },
+  {
+   "a": "bourgogne",
+   "b": "boutique",
+   "axe": "x",
+   "x": 36,
+   "z": 4.5
+  }
+ ],
+ "familles": {
+  "fruits rouges": "#c8283c",
+  "fruits noirs": "#5a1a48",
+  "fruits blancs": "#e6cf72",
+  "agrumes": "#f2d22a",
+  "floral": "#d68ac8",
+  "végétal": "#6a9a3a",
+  "épices": "#b8642a",
+  "boisé": "#8a5a30",
+  "grillé": "#6e4a2a",
+  "minéral": "#9aa4ae",
+  "confit": "#e0a020",
+  "lacté": "#f0e2b8",
+  "animal": "#7a5a44",
+  "sous-bois": "#4e5a34"
+ },
+ "verres": {
+  "bordeaux": {
+   "outer": [
+    [
+     0,
+     0
+    ],
+    [
+     0.038,
+     0
+    ],
+    [
+     0.04,
+     0.0018
+    ],
+    [
+     0.037,
+     0.0038
+    ],
+    [
+     0.012,
+     0.0075
+    ],
+    [
+     0.005,
+     0.014
+    ],
+    [
+     0.0043,
+     0.04
+    ],
+    [
+     0.0042,
+     0.09
+    ],
+    [
+     0.0065,
+     0.1
+    ],
+    [
+     0.016,
+     0.1065
+    ],
+    [
+     0.03,
+     0.118
+    ],
+    [
+     0.042,
+     0.14
+    ],
+    [
+     0.045,
+     0.16
+    ],
+    [
+     0.0432,
+     0.185
+    ],
+    [
+     0.0385,
+     0.21
+    ],
+    [
+     0.0345,
+     0.225
+    ]
+   ],
+   "inner": [
+    [
+     0.0333,
+     0.225
+    ],
+    [
+     0.0372,
+     0.21
+    ],
+    [
+     0.042,
+     0.185
+    ],
+    [
+     0.0438,
+     0.16
+    ],
+    [
+     0.0408,
+     0.14
+    ],
+    [
+     0.029,
+     0.1192
+    ],
+    [
+     0.012,
+     0.1088
+    ],
+    [
+     0,
+     0.1072
+    ]
+   ],
+   "remplissage": 0.152
+  },
+  "bourgogne": {
+   "outer": [
+    [
+     0,
+     0
+    ],
+    [
+     0.04,
+     0
+    ],
+    [
+     0.042,
+     0.0018
+    ],
+    [
+     0.039,
+     0.0038
+    ],
+    [
+     0.012,
+     0.0075
+    ],
+    [
+     0.005,
+     0.014
+    ],
+    [
+     0.0043,
+     0.04
+    ],
+    [
+     0.0042,
+     0.08
+    ],
+    [
+     0.0065,
+     0.09
+    ],
+    [
+     0.018,
+     0.0965
+    ],
+    [
+     0.038,
+     0.108
+    ],
+    [
+     0.052,
+     0.125
+    ],
+    [
+     0.057,
+     0.145
+    ],
+    [
+     0.054,
+     0.168
+    ],
+    [
+     0.046,
+     0.19
+    ],
+    [
+     0.04,
+     0.205
+    ]
+   ],
+   "inner": [
+    [
+     0.0388,
+     0.205
+    ],
+    [
+     0.0448,
+     0.19
+    ],
+    [
+     0.0528,
+     0.168
+    ],
+    [
+     0.0558,
+     0.145
+    ],
+    [
+     0.0508,
+     0.125
+    ],
+    [
+     0.0368,
+     0.1088
+    ],
+    [
+     0.017,
+     0.0978
+    ],
+    [
+     0,
+     0.0965
+    ]
+   ],
+   "remplissage": 0.128
+  },
+  "tulipe": {
+   "outer": [
+    [
+     0,
+     0
+    ],
+    [
+     0.034,
+     0
+    ],
+    [
+     0.036,
+     0.0016
+    ],
+    [
+     0.033,
+     0.0034
+    ],
+    [
+     0.011,
+     0.007
+    ],
+    [
+     0.0048,
+     0.013
+    ],
+    [
+     0.004,
+     0.04
+    ],
+    [
+     0.004,
+     0.078
+    ],
+    [
+     0.006,
+     0.086
+    ],
+    [
+     0.015,
+     0.092
+    ],
+    [
+     0.028,
+     0.104
+    ],
+    [
+     0.0365,
+     0.122
+    ],
+    [
+     0.038,
+     0.14
+    ],
+    [
+     0.036,
+     0.162
+    ],
+    [
+     0.032,
+     0.182
+    ],
+    [
+     0.029,
+     0.195
+    ]
+   ],
+   "inner": [
+    [
+     0.028,
+     0.195
+    ],
+    [
+     0.0309,
+     0.182
+    ],
+    [
+     0.0349,
+     0.162
+    ],
+    [
+     0.0369,
+     0.14
+    ],
+    [
+     0.0354,
+     0.122
+    ],
+    [
+     0.027,
+     0.1048
+    ],
+    [
+     0.0145,
+     0.0932
+    ],
+    [
+     0,
+     0.0918
+    ]
+   ],
+   "remplissage": 0.13
+  },
+  "flute": {
+   "outer": [
+    [
+     0,
+     0
+    ],
+    [
+     0.034,
+     0
+    ],
+    [
+     0.036,
+     0.0016
+    ],
+    [
+     0.033,
+     0.0034
+    ],
+    [
+     0.01,
+     0.007
+    ],
+    [
+     0.0045,
+     0.013
+    ],
+    [
+     0.0038,
+     0.04
+    ],
+    [
+     0.0037,
+     0.1
+    ],
+    [
+     0.0055,
+     0.108
+    ],
+    [
+     0.012,
+     0.115
+    ],
+    [
+     0.02,
+     0.13
+    ],
+    [
+     0.025,
+     0.16
+    ],
+    [
+     0.0255,
+     0.19
+    ],
+    [
+     0.024,
+     0.22
+    ],
+    [
+     0.0225,
+     0.245
+    ]
+   ],
+   "inner": [
+    [
+     0.0215,
+     0.245
+    ],
+    [
+     0.023,
+     0.22
+    ],
+    [
+     0.0245,
+     0.19
+    ],
+    [
+     0.024,
+     0.16
+    ],
+    [
+     0.019,
+     0.131
+    ],
+    [
+     0.011,
+     0.117
+    ],
+    [
+     0.004,
+     0.111
+    ],
+    [
+     0,
+     0.1105
+    ]
+   ],
+   "remplissage": 0.205
+  }
+ },
+ "bouteilles": [
+  {
+   "id": "collines",
+   "salle": "bordeaux",
+   "forme": "bordeaux",
+   "verre": "bordeaux",
+   "nom": "Château des Collines",
+   "millesime": "2018",
+   "appellation": "Pauillac",
+   "type": "Rouge",
+   "verreCouleur": "#1f5a1c",
+   "verreDensite": 0.006,
+   "lodCouleur": "#1a0e0a",
+   "vin": "#2a030a",
+   "vinVerre": "#4d0715",
+   "capsule": "#521018",
+   "capsuleMetal": 0.85,
+   "etiquette": {
+    "fond": "#ece2c8",
+    "encre": "#281c16",
+    "accent": "#96702a",
+    "rouge": "#6e1220",
+    "embleme": "chateau",
+    "police": "serif",
+    "haut": "GRAND VIN DE BORDEAUX",
+    "bas": "Appellation Pauillac Contrôlée",
+    "degre": "13,5 % vol."
+   },
+   "notes": {
+    "robe": "Grenat profond aux reflets pourpres, larmes épaisses sur la paroi.",
+    "nez": "Cassis et mûre mûrs, puis cèdre, tabac blond et une pointe de vanille.",
+    "bouche": "Ample et fraîche, tanins fins et serrés, finale longue sur la réglisse et le graphite.",
+    "accords": "Agneau de Pauillac, entrecôte bordelaise, fromages affinés.",
+    "service": "Servir à 17 °C · Carafer 1 h · À boire jusqu'en 2040"
+   },
+   "prix": 85,
+   "aromes": [
+    [
+     "Cassis",
+     "fruits noirs"
+    ],
+    [
+     "Mûre",
+     "fruits noirs"
+    ],
+    [
+     "Cèdre",
+     "boisé"
+    ],
+    [
+     "Tabac blond",
+     "épices"
+    ],
+    [
+     "Vanille",
+     "boisé"
+    ],
+    [
+     "Graphite",
+     "minéral"
+    ]
+   ]
+  },
+  {
+   "id": "belair",
+   "salle": "bordeaux",
+   "forme": "bordeaux",
+   "verre": "bordeaux",
+   "nom": "Château Belair-Lagune",
+   "millesime": "2015",
+   "appellation": "Margaux",
+   "type": "Rouge",
+   "verreCouleur": "#2c4a18",
+   "verreDensite": 0.006,
+   "lodCouleur": "#170c08",
+   "vin": "#2b040c",
+   "vinVerre": "#55091a",
+   "capsule": "#1a1a1a",
+   "capsuleMetal": 0.6,
+   "etiquette": {
+    "fond": "#f4f0e6",
+    "encre": "#1d1d24",
+    "accent": "#1d1d24",
+    "rouge": "#7a1424",
+    "embleme": "ecusson",
+    "police": "serif",
+    "haut": "PREMIER GRAND VIN",
+    "bas": "Appellation Margaux Contrôlée",
+    "degre": "13 % vol."
+   },
+   "notes": {
+    "robe": "Rubis sombre, à peine tuilé sur le disque.",
+    "nez": "Violette, framboise, puis notes de cuir fin, de sous-bois et de truffe.",
+    "bouche": "Soyeuse et élégante, tanins fondus, grande finesse aromatique, finale florale.",
+    "accords": "Filet de bœuf aux morilles, pigeonneau rôti, comté 24 mois.",
+    "service": "Servir à 17 °C · Carafer 30 min · À son apogée"
+   },
+   "prix": 120,
+   "aromes": [
+    [
+     "Violette",
+     "floral"
+    ],
+    [
+     "Framboise",
+     "fruits rouges"
+    ],
+    [
+     "Cuir",
+     "animal"
+    ],
+    [
+     "Sous-bois",
+     "sous-bois"
+    ],
+    [
+     "Truffe",
+     "sous-bois"
+    ]
+   ]
+  },
+  {
+   "id": "moulins",
+   "salle": "bordeaux",
+   "forme": "bordeaux",
+   "verre": "bordeaux",
+   "nom": "Clos des Trois Moulins",
+   "millesime": "2016",
+   "appellation": "Saint-Émilion Grand Cru",
+   "type": "Rouge",
+   "verreCouleur": "#3a3216",
+   "verreDensite": 0.005,
+   "lodCouleur": "#140b06",
+   "vin": "#300509",
+   "vinVerre": "#5e0a17",
+   "capsule": "#b08a3a",
+   "capsuleMetal": 0.95,
+   "etiquette": {
+    "fond": "#e8dcc0",
+    "encre": "#3a2414",
+    "accent": "#7a5520",
+    "rouge": "#7a2a12",
+    "embleme": "moulins",
+    "police": "serif",
+    "haut": "SAINT-ÉMILION GRAND CRU",
+    "bas": "Appellation Saint-Émilion Grand Cru Contrôlée",
+    "degre": "14 % vol."
+   },
+   "notes": {
+    "robe": "Pourpre intense, presque noir au cœur.",
+    "nez": "Prune, cerise noire confite, moka et épices douces.",
+    "bouche": "Charnue et veloutée, merlot gourmand, tanins enrobés, finale chocolatée.",
+    "accords": "Lamproie à la bordelaise, magret de canard, cèpes poêlés.",
+    "service": "Servir à 16 °C · Carafer 1 h · À boire jusqu'en 2036"
+   },
+   "prix": 65,
+   "aromes": [
+    [
+     "Prune",
+     "fruits noirs"
+    ],
+    [
+     "Cerise noire",
+     "fruits noirs"
+    ],
+    [
+     "Moka",
+     "grillé"
+    ],
+    [
+     "Épices douces",
+     "épices"
+    ],
+    [
+     "Chocolat",
+     "grillé"
+    ]
+   ]
+  },
+  {
+   "id": "brume",
+   "salle": "bordeaux",
+   "forme": "bordeaux",
+   "verre": "tulipe",
+   "nom": "Château La Brume Dorée",
+   "millesime": "2017",
+   "appellation": "Sauternes",
+   "type": "Blanc liquoreux",
+   "verreCouleur": "#f2f6ee",
+   "verreDensite": 0.2,
+   "lodCouleur": "#b07a18",
+   "vin": "#c98a12",
+   "vinVerre": "#d9a13a",
+   "capsule": "#c9a24a",
+   "capsuleMetal": 1.0,
+   "etiquette": {
+    "fond": "#f7f1df",
+    "encre": "#4a3510",
+    "accent": "#b08a30",
+    "rouge": "#9a6a10",
+    "embleme": "soleil",
+    "police": "serif",
+    "haut": "PREMIER CRU DE SAUTERNES",
+    "bas": "Appellation Sauternes Contrôlée",
+    "degre": "14 % vol."
+   },
+   "notes": {
+    "robe": "Or ambré, lumineux, reflets cuivrés.",
+    "nez": "Abricot sec, miel d'acacia, écorce d'orange confite, safran.",
+    "bouche": "Riche et onctueuse, équilibrée par une belle acidité, finale interminable sur le coing.",
+    "accords": "Foie gras, roquefort, tarte aux abricots.",
+    "service": "Servir à 8 °C · Garde : 30 ans et plus"
+   },
+   "prix": 70,
+   "aromes": [
+    [
+     "Abricot sec",
+     "confit"
+    ],
+    [
+     "Miel d'acacia",
+     "confit"
+    ],
+    [
+     "Orange confite",
+     "agrumes"
+    ],
+    [
+     "Safran",
+     "épices"
+    ],
+    [
+     "Coing",
+     "fruits blancs"
+    ]
+   ]
+  },
+  {
+   "id": "varenne",
+   "salle": "bourgogne",
+   "forme": "bourgogne",
+   "verre": "bourgogne",
+   "nom": "Domaine Varenne-Morel",
+   "millesime": "2019",
+   "appellation": "Gevrey-Chambertin",
+   "type": "Rouge",
+   "verreCouleur": "#4a5a1c",
+   "verreDensite": 0.008,
+   "lodCouleur": "#2a0a0a",
+   "vin": "#3a050c",
+   "vinVerre": "#7a1222",
+   "capsule": "#7a1a24",
+   "capsuleMetal": 0.8,
+   "etiquette": {
+    "fond": "#efe6d2",
+    "encre": "#2a1a12",
+    "accent": "#7a1a24",
+    "rouge": "#7a1a24",
+    "embleme": "grappe",
+    "police": "serif",
+    "haut": "BOURGOGNE · CÔTE DE NUITS",
+    "bas": "Appellation Gevrey-Chambertin Contrôlée",
+    "degre": "13 % vol."
+   },
+   "notes": {
+    "robe": "Rubis clair et brillant, typique du pinot noir.",
+    "nez": "Griotte, framboise écrasée, rose fanée, une touche de réglisse.",
+    "bouche": "Fine et tendue, tanins de dentelle, belle minéralité, finale saline.",
+    "accords": "Bœuf bourguignon, coq au vin, époisses.",
+    "service": "Servir à 15 °C · Pas de carafe · À boire jusqu'en 2032"
+   },
+   "prix": 95,
+   "aromes": [
+    [
+     "Griotte",
+     "fruits rouges"
+    ],
+    [
+     "Framboise",
+     "fruits rouges"
+    ],
+    [
+     "Rose fanée",
+     "floral"
+    ],
+    [
+     "Réglisse",
+     "épices"
+    ]
+   ]
+  },
+  {
+   "id": "perrieres",
+   "salle": "bourgogne",
+   "forme": "bourgogne",
+   "verre": "bourgogne",
+   "nom": "Domaine des Perrières",
+   "millesime": "2020",
+   "appellation": "Meursault",
+   "type": "Blanc",
+   "verreCouleur": "#8a9a50",
+   "verreDensite": 0.03,
+   "lodCouleur": "#7a7022",
+   "vin": "#c9a23a",
+   "vinVerre": "#e3c766",
+   "capsule": "#e0d8c4",
+   "capsuleMetal": 0.3,
+   "etiquette": {
+    "fond": "#faf6ec",
+    "encre": "#2a2a2a",
+    "accent": "#8a7a3a",
+    "rouge": "#8a6a20",
+    "embleme": "grappe",
+    "police": "serif",
+    "haut": "BOURGOGNE · CÔTE DE BEAUNE",
+    "bas": "Appellation Meursault Contrôlée",
+    "degre": "13,5 % vol."
+   },
+   "notes": {
+    "robe": "Or pâle aux reflets verts.",
+    "nez": "Beurre frais, noisette grillée, fleur d'aubépine, pointe de silex.",
+    "bouche": "Gras et ample, tenu par une vive minéralité, finale briochée.",
+    "accords": "Volaille de Bresse à la crème, homard, comté.",
+    "service": "Servir à 12 °C · À boire jusqu'en 2030"
+   },
+   "prix": 110,
+   "aromes": [
+    [
+     "Beurre frais",
+     "lacté"
+    ],
+    [
+     "Noisette grillée",
+     "grillé"
+    ],
+    [
+     "Aubépine",
+     "floral"
+    ],
+    [
+     "Silex",
+     "minéral"
+    ],
+    [
+     "Brioche",
+     "lacté"
+    ]
+   ]
+  },
+  {
+   "id": "garrigue",
+   "salle": "bourgogne",
+   "forme": "bourgogne",
+   "verre": "bourgogne",
+   "nom": "Mas de la Garrigue",
+   "millesime": "2019",
+   "appellation": "Châteauneuf-du-Pape",
+   "type": "Rouge",
+   "verreCouleur": "#2a2a14",
+   "verreDensite": 0.005,
+   "lodCouleur": "#120806",
+   "vin": "#2a0408",
+   "vinVerre": "#5a0b18",
+   "capsule": "#2a2a2a",
+   "capsuleMetal": 0.5,
+   "etiquette": {
+    "fond": "#e6d8b8",
+    "encre": "#2e1a10",
+    "accent": "#8a2a1a",
+    "rouge": "#8a2a1a",
+    "embleme": "ecusson",
+    "police": "serif",
+    "haut": "VALLÉE DU RHÔNE",
+    "bas": "Appellation Châteauneuf-du-Pape Contrôlée",
+    "degre": "15 % vol."
+   },
+   "notes": {
+    "robe": "Grenat profond, reflets violines.",
+    "nez": "Fruits noirs, garrigue, thym, laurier, poivre et cuir.",
+    "bouche": "Puissante et solaire, grenache généreux, tanins mûrs, finale épicée.",
+    "accords": "Daube provençale, gibier, agneau aux herbes.",
+    "service": "Servir à 17 °C · Carafer 1 h · À boire jusqu'en 2035"
+   },
+   "prix": 75,
+   "aromes": [
+    [
+     "Mûre",
+     "fruits noirs"
+    ],
+    [
+     "Thym",
+     "végétal"
+    ],
+    [
+     "Laurier",
+     "végétal"
+    ],
+    [
+     "Poivre",
+     "épices"
+    ],
+    [
+     "Cuir",
+     "animal"
+    ]
+   ]
+  },
+  {
+   "id": "lucie",
+   "salle": "bourgogne",
+   "forme": "provence",
+   "verre": "tulipe",
+   "nom": "Bastide Sainte-Lucie",
+   "millesime": "2023",
+   "appellation": "Côtes de Provence",
+   "type": "Rosé",
+   "verreCouleur": "#f4f8f4",
+   "verreDensite": 0.3,
+   "lodCouleur": "#e8a28a",
+   "vin": "#e89a84",
+   "vinVerre": "#f2b09c",
+   "capsule": "#e8c8c0",
+   "capsuleMetal": 0.4,
+   "etiquette": {
+    "fond": "#fbf8f2",
+    "encre": "#5a6a7a",
+    "accent": "#d08a7a",
+    "rouge": "#c07060",
+    "embleme": "rameau",
+    "police": "moderne",
+    "haut": "CÔTES DE PROVENCE",
+    "bas": "Appellation Côtes de Provence Contrôlée",
+    "degre": "12,5 % vol."
+   },
+   "notes": {
+    "robe": "Rose pâle pétale, reflets pêche.",
+    "nez": "Pêche blanche, groseille, agrumes et fleurs blanches.",
+    "bouche": "Fraîche et délicate, belle vivacité, finale saline et légèrement épicée.",
+    "accords": "Salades d'été, poissons grillés, cuisine méditerranéenne.",
+    "service": "Servir à 9 °C · À boire dans l'année"
+   },
+   "prix": 22,
+   "aromes": [
+    [
+     "Pêche blanche",
+     "fruits blancs"
+    ],
+    [
+     "Groseille",
+     "fruits rouges"
+    ],
+    [
+     "Agrumes",
+     "agrumes"
+    ],
+    [
+     "Fleurs blanches",
+     "floral"
+    ]
+   ]
+  },
+  {
+   "id": "delorme",
+   "salle": "champagne",
+   "forme": "champagne",
+   "verre": "flute",
+   "nom": "Delorme-Vallet",
+   "millesime": "Brut",
+   "appellation": "Champagne Grand Cru",
+   "type": "Effervescent",
+   "bulles": true,
+   "verreCouleur": "#1c3a14",
+   "verreDensite": 0.004,
+   "lodCouleur": "#0e1a0a",
+   "vin": "#d9c06a",
+   "vinVerre": "#ecd98a",
+   "capsule": "#c9a24a",
+   "capsuleMetal": 1.0,
+   "etiquette": {
+    "fond": "#121212",
+    "encre": "#d8b36a",
+    "accent": "#d8b36a",
+    "rouge": "#d8b36a",
+    "embleme": "couronne",
+    "police": "serif",
+    "haut": "CHAMPAGNE",
+    "bas": "Grand Cru · Blanc de Blancs",
+    "degre": "12 % vol."
+   },
+   "notes": {
+    "robe": "Or pâle, bulles très fines et persistantes, cordon régulier.",
+    "nez": "Agrumes, pomme verte, brioche toastée et craie.",
+    "bouche": "Vive et crémeuse, effervescence délicate, finale ciselée et minérale.",
+    "accords": "Huîtres, langoustines, apéritif.",
+    "service": "Servir à 8 °C · Flûte ou verre tulipe"
+   },
+   "prix": 58,
+   "aromes": [
+    [
+     "Citron",
+     "agrumes"
+    ],
+    [
+     "Pomme verte",
+     "fruits blancs"
+    ],
+    [
+     "Brioche toastée",
+     "grillé"
+    ],
+    [
+     "Craie",
+     "minéral"
+    ]
+   ]
+  },
+  {
+   "id": "delorme_rose",
+   "salle": "champagne",
+   "forme": "champagne",
+   "verre": "flute",
+   "nom": "Delorme-Vallet Rosé",
+   "millesime": "Brut",
+   "appellation": "Champagne Rosé",
+   "type": "Effervescent rosé",
+   "bulles": true,
+   "verreCouleur": "#f0f4ee",
+   "verreDensite": 0.25,
+   "lodCouleur": "#d0806a",
+   "vin": "#e0806a",
+   "vinVerre": "#f0a08a",
+   "capsule": "#e8b0a8",
+   "capsuleMetal": 0.95,
+   "etiquette": {
+    "fond": "#f6e8e4",
+    "encre": "#5a2a2a",
+    "accent": "#b07070",
+    "rouge": "#a05050",
+    "embleme": "couronne",
+    "police": "serif",
+    "haut": "CHAMPAGNE",
+    "bas": "Rosé · Assemblage",
+    "degre": "12 % vol."
+   },
+   "notes": {
+    "robe": "Rose saumoné, bulles fines.",
+    "nez": "Fraise des bois, framboise, pétale de rose et pain grillé.",
+    "bouche": "Fruitée et fraîche, mousse soyeuse, finale sur les petits fruits rouges.",
+    "accords": "Saumon fumé, magret rosé, desserts aux fruits rouges.",
+    "service": "Servir à 9 °C"
+   },
+   "prix": 68,
+   "aromes": [
+    [
+     "Fraise des bois",
+     "fruits rouges"
+    ],
+    [
+     "Framboise",
+     "fruits rouges"
+    ],
+    [
+     "Pétale de rose",
+     "floral"
+    ],
+    [
+     "Pain grillé",
+     "grillé"
+    ]
+   ]
+  },
+  {
+   "id": "kessler",
+   "salle": "champagne",
+   "forme": "alsace",
+   "verre": "tulipe",
+   "nom": "Domaine Kessler-Hauth",
+   "millesime": "2021",
+   "appellation": "Alsace Grand Cru · Riesling",
+   "type": "Blanc",
+   "verreCouleur": "#3a6a22",
+   "verreDensite": 0.01,
+   "lodCouleur": "#3a5a1a",
+   "vin": "#d4c25a",
+   "vinVerre": "#ece08a",
+   "capsule": "#2a4a2a",
+   "capsuleMetal": 0.7,
+   "etiquette": {
+    "fond": "#f3eee0",
+    "encre": "#1e2a1e",
+    "accent": "#2a5a2a",
+    "rouge": "#2a5a2a",
+    "embleme": "maison",
+    "police": "serif",
+    "haut": "VIN D'ALSACE",
+    "bas": "Alsace Grand Cru · Riesling",
+    "degre": "12,5 % vol."
+   },
+   "notes": {
+    "robe": "Jaune paille clair, reflets verts.",
+    "nez": "Citron vert, pêche de vigne, fleurs de tilleul, notes pétrolées.",
+    "bouche": "Sec et tranchant, grande pureté, acidité ciselée, finale longue et saline.",
+    "accords": "Choucroute de la mer, truite aux amandes, munster.",
+    "service": "Servir à 10 °C · À boire jusqu'en 2035"
+   },
+   "prix": 38,
+   "aromes": [
+    [
+     "Citron vert",
+     "agrumes"
+    ],
+    [
+     "Pêche de vigne",
+     "fruits blancs"
+    ],
+    [
+     "Tilleul",
+     "floral"
+    ],
+    [
+     "Notes pétrolées",
+     "minéral"
+    ]
+   ]
+  },
+  {
+   "id": "loups",
+   "salle": "champagne",
+   "forme": "bourgogne",
+   "verre": "tulipe",
+   "nom": "Domaine de la Grange aux Loups",
+   "millesime": "2022",
+   "appellation": "Sancerre",
+   "type": "Blanc",
+   "verreCouleur": "#5a6a2a",
+   "verreDensite": 0.015,
+   "lodCouleur": "#4a5020",
+   "vin": "#d8cc6a",
+   "vinVerre": "#ece292",
+   "capsule": "#d8d8d8",
+   "capsuleMetal": 0.9,
+   "etiquette": {
+    "fond": "#ffffff",
+    "encre": "#22303a",
+    "accent": "#22303a",
+    "rouge": "#3a6a8a",
+    "embleme": "etoile",
+    "police": "moderne",
+    "haut": "VAL DE LOIRE",
+    "bas": "Appellation Sancerre Contrôlée",
+    "degre": "13 % vol."
+   },
+   "notes": {
+    "robe": "Jaune pâle, reflets argentés.",
+    "nez": "Pamplemousse, groseille à maquereau, buis et pierre à fusil.",
+    "bouche": "Vive et désaltérante, sauvignon précis, finale minérale et fumée.",
+    "accords": "Crottin de Chavignol, sandre au beurre blanc, asperges.",
+    "service": "Servir à 10 °C · À boire jusqu'en 2028"
+   },
+   "prix": 32,
+   "aromes": [
+    [
+     "Pamplemousse",
+     "agrumes"
+    ],
+    [
+     "Groseille à maquereau",
+     "végétal"
+    ],
+    [
+     "Buis",
+     "végétal"
+    ],
+    [
+     "Pierre à fusil",
+     "minéral"
+    ]
+   ]
+  }
+ ]
+}
